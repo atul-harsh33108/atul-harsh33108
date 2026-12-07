@@ -2,13 +2,28 @@
 
 <img src="assets/profile-header.svg" width="100%" alt="Atul Harsh, AI and machine learning engineer" />
 
+[Featured projects](#featured-projects) · [IEEE research](#publications) · [Repository index](#repository-index) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
+
 **GenAI · Multimodal RAG · LLM applications · MLOps · DevOps & AWS**
 
 I build AI systems that run offline, ship on Kubernetes, and can be measured in production.
 
-[Featured projects](#featured-projects) · [IEEE research](#publications) · [Repository index](#repository-index) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atul-harsh-7-0000000ah/)
+<div align="center">
+
+[![Explore the RAG platform](https://img.shields.io/badge/Explore%20the%20RAG%20platform-155E75?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108/rag-mlops-platform)
+[![Read the research](https://img.shields.io/badge/Read%20the%20research-4338CA?style=for-the-badge)](#publications)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atul-harsh-7-0000000ah/)
+
+</div>
+
+| [IEEE research](#publications) | [Offline multimodal RAG](#publications) | [Sentiment-aware RAG](https://github.com/atul-harsh33108/ecommerce-laptop-rag) |
+| :---: | :---: | :---: |
+| **2** conference papers | **0.86** Recall@5 in MORAG | **984** laptops indexed |
+
+<div align="center">
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108)
 [![Followers](https://img.shields.io/github/followers/atul-harsh33108?style=for-the-badge&color=8B5CF6&label=Followers&logo=github)](https://github.com/atul-harsh33108)
 [![Public Repos](https://badges.pufler.dev/repos/atul-harsh33108?style=for-the-badge&color=36BCF7&label=Public%20Repos&logo=github)](https://github.com/atul-harsh33108?tab=repositories)
@@ -32,6 +47,8 @@ I’m an AI/ML engineer based in Gurugram, India. I work across model training, 
 
 ### 🏆 [rag-mlops-platform](https://github.com/atul-harsh33108/rag-mlops-platform)
 > **Flagship** — production-grade multi-tenant RAG SaaS
+
+<a href="https://github.com/atul-harsh33108/rag-mlops-platform"><img src="assets/rag-platform-overview.svg" width="100%" alt="RAG platform request flow from the tenant's query through hybrid retrieval and reranking to a traced, evaluated, and metered answer" /></a>
 
 Every answer **traced · costed · evaluated · billable**. FastAPI + LangChain + Qdrant, MLflow + Airflow + Langfuse observability, RAGAS/DeepEval eval gates, with an **AWS EKS deployment path via one Helm chart**.
 
