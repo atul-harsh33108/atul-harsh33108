@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title description">
+  <title id="title">Atul Harsh</title>
+  <desc id="description">AI and data systems, from model to deployment. An illustration shows storefront events flowing into an analytics warehouse.</desc>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="100%">
+      <stop stop-color="#101832"/>
+      <stop offset="1" stop-color="#1b2547"/>
+    </linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M0 25V0h25" fill="none" stroke="#a5b6ee" stroke-opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="340" rx="25" fill="url(#sky)"/>
+  <path d="M485 1h450a24 24 0 0 1 24 24v290a24 24 0 0 1-24 24H485z" fill="url(#grid)"/>
+  <path d="M48 66h66" stroke="#ff9a87" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="46" y="120" fill="#64e1ec" font-size="23" font-weight="700" letter-spacing="4">AI &amp; DATA SYSTEMS</text>
+    <text x="42" y="211" fill="#fff5e5" font-size="96" font-weight="750" letter-spacing="-5">Atul Harsh</text>
+    <text x="48" y="260" fill="#d9ddf1" font-size="26">From model to deployment</text>
+  </g>
+  <g fill="none" stroke-width="3">
+    <path d="M637 142h53q18 0 18 18v18q0 18 18 18h65" stroke="#64e1ec"/>
+    <path d="M637 169h36q15 0 15 15v49q0 15 15 15h75" stroke="#c0a4ff" stroke-dasharray="3 9" stroke-linecap="round"/>
+    <path d="M662 142h20m69 54h15" stroke="#fff5e5" stroke-linecap="round"/>
+    <rect x="543" y="93" width="94" height="103" rx="16" fill="#17213b" stroke="#ff9a87"/>
+    <path d="M554 126l10-20h52l10 20zm5 0v60h62v-60m-43 60v-33h24v33" stroke="#ff9a87" stroke-linejoin="round"/>
+    <circle cx="708" cy="175" r="7" fill="#64e1ec" stroke="#101832"/>
+    <path d="M792 170v68c0 13 22 23 50 23s50-10 50-23v-68" fill="#222b4e" stroke="#c0a4ff"/>
+    <ellipse cx="842" cy="170" rx="50" ry="22" fill="#30355c" stroke="#c0a4ff"/>
+    <path d="M792 204c0 13 22 23 50 23s50-10 50-23" stroke="#c0a4ff"/>
+    <path d="M822 167v-12m20 14v-21m20 18v-30" stroke="#ffcf75" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

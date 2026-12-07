@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="223" viewBox="0 0 400 223" role="img" aria-labelledby="title desc">
+  <title id="title">ChainChat</title>
+  <desc id="desc">Build, run, and inspect a workflow.</desc>
+  <rect x="1" y="1" width="398" height="221" rx="19" fill="#101a30" stroke="#ffcf75" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M22 43h356m-356 28h356m-356 28h356" stroke="#ffcf75" opacity=".13"/>
+  <g transform="translate(0 9)" stroke="#ffcf75" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M136 42h39l30 27h60m-129-27 36 35h19"/><rect x="81" y="22" width="61" height="37" rx="8" fill="#111f35"/><rect x="190" y="54" width="63" height="37" rx="8" fill="#111f35"/><rect x="266" y="44" width="56" height="50" rx="8" fill="#111f35"/><path d="m100 40 8 7 14-14m88 37 8 7 14-14m50 10h24m-24 8h18"/>
+  </g>
+  <path d="M20 117h360" stroke="#ffcf75" opacity=".35"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="21" y="151" fill="#fff5e5" font-size="31" font-weight="720">ChainChat</text>
+    <text x="21" y="207" fill="#ffcf75" font-size="18">Build, run, and inspect a workflow.</text>
+    <text x="353" y="154" fill="#ffcf75" font-size="26">↗</text>
+  </g>
+</svg>

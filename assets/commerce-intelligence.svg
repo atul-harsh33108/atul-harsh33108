@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="223" viewBox="0 0 400 223" role="img" aria-labelledby="title desc">
+  <title id="title">Commerce Intelligence</title>
+  <desc id="desc">Ask sales questions in plain English.</desc>
+  <rect x="1" y="1" width="398" height="221" rx="19" fill="#101a30" stroke="#ff9a87" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M22 43h356m-356 28h356m-356 28h356" stroke="#ff9a87" opacity=".13"/>
+  <g transform="translate(0 9)" stroke="#ff9a87" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="100" y="28" width="54" height="57" rx="8"/><path d="M112 42h30m-30 10h23m-23 10h26M154 56h66m0 0-13-12m13 12-13 12"/><rect x="239" y="22" width="67" height="68" rx="8"/><path d="M254 74V61m17 13V48m17 26V36" stroke-width="6"/>
+  </g>
+  <path d="M20 117h360" stroke="#ff9a87" opacity=".35"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="21" y="151" fill="#fff5e5" font-size="31" font-weight="720">Commerce</text>
+    <text x="21" y="183" fill="#fff5e5" font-size="31" font-weight="720">Intelligence</text>
+    <text x="21" y="207" fill="#ff9a87" font-size="18">Ask sales questions in plain English.</text>
+    <text x="353" y="154" fill="#ff9a87" font-size="26">↗</text>
+  </g>
+</svg>
