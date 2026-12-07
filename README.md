@@ -1,12 +1,17 @@
+<!-- ╔═════════════════════════════════════════════════════════════════════╗
+     ║  PROFILE README · Atul Harsh · atul-harsh33108                        ║
+     ║  AI | ML | GenAI | RAG | LLM | MLOps | DevOps | AWS | IEEE Author     ║
+     ╚═════════════════════════════════════════════════════════════════════╝ -->
+
 <div align="center">
 
-<img src="assets/profile-header.svg" width="100%" alt="Atul Harsh, AI and machine learning engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:8B5CF6,100:36BCF7&height=280&section=header&text=Atul%20Harsh&fontSize=90&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=AI%20%7C%20ML%20%7C%20GenAI%20%7C%20MLOps%20%7C%20DevOps%20%7C%20AWS%20Engineer&descAlignY=62&descAlign=50&descFontColor=c9d1d9&descFontSize=20" alt="header banner" />
 
-**GenAI · Multimodal RAG · LLM applications · MLOps · DevOps & AWS**
+<br/>
 
-I build AI systems that run offline, ship on Kubernetes, and can be measured in production.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=740&lines=%F0%9F%A4%96+GenAI+%7C+RAG+Pipelines+%7C+LLM+Apps;%F0%9F%A7%A0+Agentic+AI+%7C+Multi-modal+LLMs;%E2%98%81%EF%B8%8F+DevOps+%7C+MLOps+%7C+Kubernetes+%7C+CI%2FCD;%F0%9F%93%84+Published+IEEE+Author+%C3%97+2;%F0%9F%9A%80+Turning+Data+into+Impact;%F0%9F%A4%A9+Innovating+Every+Day!" alt="Typing SVG" />
 
-[Featured projects](#featured-projects) · [IEEE research](#publications) · [Repository index](#repository-index) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atul-harsh-7-0000000ah/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108)
@@ -20,66 +25,66 @@ I build AI systems that run offline, ship on Kubernetes, and can be measured in 
 
 ---
 
-## About me
+## 🧠 About Me
 
-I’m an AI/ML engineer based in Gurugram, India. I work across model training, serving, containerized deployment, and CI/CD. My research covers NLP, computer vision, and deep learning. I’m open to internships, research, open-source work, and collaborations in GenAI, RAG, MLOps, and DevOps.
+```text
+┌───( atul@gpu-rig )──────( ~/dev/atul-harsh33108 )──────────────┐
+│                                                                │
+│  $ whoami                                                      │
+│    → Atul Harsh · AI/ML & GenAI Engineer                       │
+│  $ cat focus.txt                                               │
+│    → GenAI · RAG Pipelines · LLM Apps · Agentic AI             │
+│  $ ls ./research                                               │
+│    → 2× IEEE conference papers 📄                              │
+│  $ systemctl status atul                                       │
+│    → 🤩 active · innovating · open to work                     │
+│                                                                │
+└────────────────────────────────────────────────────────────────┘
+```
 
-> **In the works** · I’m privately developing the next iteration of my offline multimodal RAG work.
+```python
+class AtulHarsh:
+    """AI/ML engineer turning research into production systems."""
 
----
+    def __init__(self):
+        self.name         = "Atul Harsh"
+        self.username     = "atul-harsh33108"
+        self.location     = "Gurugram, India 🇮🇳"
+        self.role         = "AI/ML Engineer · GenAI & RAG Specialist"
+        self.focus        = ["GenAI", "RAG Pipelines", "LLM Applications", "Agentic AI"]
+        self.devops       = "Docker · Kubernetes · Helm · Terraform · Jenkins · GitHub Actions"
+        self.research     = ["NLP", "Computer Vision", "Deep Learning"]
+        self.publications = 2  # IEEE ECAI 2026 · IEEE WcCST 2026
+        self.flagship     = "rag-mlops-platform → multi-tenant RAG SaaS: traced · costed · evaluated"
+        self.exploring    = "Agentic AI · Multi-modal LLMs · Advanced RAG Architectures"
+        self.open_to      = "collaborations · internships · research · open source"
 
-## Featured projects
+    def say_hi(self):
+        return "Bridging AI research and production — one commit at a time 🚀"
+```
 
-### 🏆 [rag-mlops-platform](https://github.com/atul-harsh33108/rag-mlops-platform)
-> **Flagship** — production-grade multi-tenant RAG SaaS
+<details>
+<summary>⚡ Quick facts</summary>
 
-Every answer **traced · costed · evaluated · billable**. FastAPI + LangChain + Qdrant, MLflow + Airflow + Langfuse observability, RAGAS/DeepEval eval gates, with an **AWS EKS deployment path via one Helm chart**.
+- 🔭 **Currently building:** [`rag-mlops-platform`](https://github.com/atul-harsh33108/rag-mlops-platform) — production-grade multi-tenant RAG SaaS · [`ChainChat`](https://github.com/atul-harsh33108/ChainChat)
+- 🏗️ I build the whole stack — model training → serving → Docker → K8s → Jenkins CI/CD
+- 🌱 **Learning:** Agentic AI · Multi-modal LLMs · Advanced RAG Architectures
+- 👯 **Open to collaborate on:** GenAI / RAG / MLOps / DevOps projects
+- 💬 **Ask me about:** RAG pipelines · LLM serving · Vector DBs · Kubernetes · CI/CD
+- 🎓 **Certificates:** all in [`My-Certificate`](https://github.com/atul-harsh33108/My-Certificate)
+- ⚡ **Fun fact:** every project I build ships with Docker + a CI/CD pipeline 🐳🔄
 
-- **Retrieval** combines dense and sparse search in Qdrant and uses a cross-encoder to rerank results.
-- **Operations** include per-tenant usage metering, quality evaluation in CI, and deployment paths from Docker Compose to Kubernetes.
-
-`FastAPI` `LangChain` `Qdrant` `MLflow` `Airflow` `Langfuse` `Helm` `Argo CD` `Terraform` `AWS EKS`
-
-### 🎨 [Offline-MultiModal-RAG](https://github.com/atul-harsh33108/Offline-MultiModal-RAG)
-> **Text + images + audio, fully offline** — zero cloud dependency
-
-Multi-modal RAG running entirely on local models — private, air-gap-friendly retrieval over heterogeneous data. 📄 **Published as MORAG (IEEE ECAI 2026)** — see [Publications](#publications) above.
-
-`Multi-modal` `Local LLMs` `Whisper` `CLIP` `ChromaDB`
-
-### 🛍️ [ecommerce-laptop-rag](https://github.com/atul-harsh33108/ecommerce-laptop-rag)
-> RAG over **984 laptops** with sentiment-aware retrieval
-
-DistilBERT sentiment filtering + **Gemini 2.5 Flash** generation + ChromaDB, wrapped in a Streamlit UI with charts, comparison tool & chat history.
-
-`LangChain` `ChromaDB` `Gemini` `DistilBERT` `Streamlit`
-
-### 💬 [ChainChat](https://github.com/atul-harsh33108/ChainChat)
-> Real-time conversational chat application
-
-A modern, fast chat experience — one of my most actively developed projects right now.
-
-`JavaScript` `Real-time` `Chat`
-
-### 🕸️ [RAG-Chatbot-on-web-scraped-data](https://github.com/atul-harsh33108/RAG-Chatbot-on-web-scraped-data)
-> Chatbot grounded in **live web-scraped data**
-
-Scrape → chunk → embed → retrieve → answer: a complete from-scratch RAG pipeline over dynamic web content.
-
-`Web Scraping` `Embeddings` `Vector DB` `RAG`
-
-### 🎬 [movie-sentiment-app](https://github.com/atul-harsh33108/movie-sentiment-app)
-> **91.92% accuracy** on IMDB 50K — shipped like production software
-
-LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and automated end-to-end with **Jenkins CI/CD**.
-
-`TensorFlow` `LSTM` `Docker` `Jenkins` `CI/CD`
+</details>
 
 ---
 
-## Publications
+## 📄 Publications
 
-Two peer-reviewed IEEE conference papers on offline multimodal retrieval, question answering, and document retrieval.
+> Peer-reviewed IEEE conference papers — because research and production should feed each other.
+
+<table>
+<tr>
+<td width="50%">
 
 ### 📑 [MORAG: A Multimodal Offline RAG System Using LLMs](https://ieeexplore.ieee.org/document/11613599)
 
@@ -97,6 +102,9 @@ A fully **offline multimodal RAG** system — text, image & audio — with zero 
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FECAI69016.2026.11613599-36BCF7?style=flat-square)](https://doi.org/10.1109/ECAI69016.2026.11613599)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square)](https://ieeexplore.ieee.org/document/11613599)
 
+</td>
+<td width="50%">
+
 ### 📑 [Fine-Tuning T5 and BERT for QA & Document Retrieval](https://ieeexplore.ieee.org/document/11495641)
 
 **2026 World Conference on Computational Science and Technology (WcCST)** · IEEE
@@ -113,9 +121,86 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FWcCST67302.2026.11495641-8B5CF6?style=flat-square)](https://doi.org/10.1109/WcCST67302.2026.11495641)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square)](https://ieeexplore.ieee.org/document/11495641)
 
+</td>
+</tr>
+</table>
+
 ---
 
-## Repository index
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏆 [rag-mlops-platform](https://github.com/atul-harsh33108/rag-mlops-platform)
+> **Flagship** — production-grade multi-tenant RAG SaaS
+
+Every answer **traced · costed · evaluated · billable**. FastAPI + LangChain + Qdrant, MLflow + Airflow + Langfuse observability, RAGAS/DeepEval eval gates — shipped via **one Helm chart to AWS EKS**.
+
+`FastAPI` `LangChain` `Qdrant` `MLflow` `Airflow` `Langfuse` `Helm` `Argo CD` `Terraform` `AWS EKS`
+
+</td>
+<td width="50%">
+
+### 🎨 [Offline-MultiModal-RAG](https://github.com/atul-harsh33108/Offline-MultiModal-RAG)
+> **Text + images + audio, fully offline** — zero cloud dependency
+
+Multi-modal RAG running entirely on local models — private, air-gap-friendly retrieval over heterogeneous data. 📄 **Published as MORAG (IEEE ECAI 2026)** — see [Publications](#-publications) above.
+
+`Multi-modal` `Local LLMs` `Whisper` `CLIP` `ChromaDB`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🛍️ [ecommerce-laptop-rag](https://github.com/atul-harsh33108/ecommerce-laptop-rag)
+> RAG over **984 laptops** with sentiment-aware retrieval
+
+DistilBERT sentiment filtering + **Gemini 2.5 Flash** generation + ChromaDB, wrapped in a Streamlit UI with charts, comparison tool & chat history.
+
+`LangChain` `ChromaDB` `Gemini` `DistilBERT` `Streamlit`
+
+</td>
+<td width="50%">
+
+### 💬 [ChainChat](https://github.com/atul-harsh33108/ChainChat)
+> Real-time conversational chat application
+
+A modern, fast chat experience — one of my most actively developed projects right now.
+
+`JavaScript` `Real-time` `Chat`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🕸️ [RAG-Chatbot-on-web-scraped-data](https://github.com/atul-harsh33108/RAG-Chatbot-on-web-scraped-data)
+> Chatbot grounded in **live web-scraped data**
+
+Scrape → chunk → embed → retrieve → answer: a complete from-scratch RAG pipeline over dynamic web content.
+
+`Web Scraping` `Embeddings` `Vector DB` `RAG`
+
+</td>
+<td width="50%">
+
+### 🎬 [movie-sentiment-app](https://github.com/atul-harsh33108/movie-sentiment-app)
+> **91.92% accuracy** on IMDB 50K — shipped like production software
+
+LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and automated end-to-end with **Jenkins CI/CD**.
+
+`TensorFlow` `LSTM` `Docker` `Jenkins` `CI/CD`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🗂️ All Repositories by Category
 
 <details>
 <summary><b>🤖 RAG & LLM Applications</b></summary>
@@ -195,7 +280,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 ---
 
-## Tech stack
+## 🛠️ Tech Arsenal
 
 <div align="center">
 
@@ -207,7 +292,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 </div>
 
-<details>
+<details open>
 <summary><b>💻 Languages</b></summary>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -222,7 +307,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 </details>
 
-<details>
+<details open>
 <summary><b>🤖 AI / ML / GenAI</b></summary>
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -239,7 +324,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 </details>
 
-<details>
+<details open>
 <summary><b>☁️ DevOps & Cloud</b></summary>
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
@@ -256,7 +341,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 </details>
 
-<details>
+<details open>
 <summary><b>🗄️ Data & AI Infrastructure</b></summary>
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -276,7 +361,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 </details>
 
-<details>
+<details open>
 <summary><b>🌐 Web & Apps</b></summary>
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -300,9 +385,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 ---
 
-## GitHub activity
-
-### GitHub stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -316,11 +399,17 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 </div>
 
-### GitHub achievements
+---
+
+## 🏆 GitHub Achievements
 
 <div align="center">
 <img src="https://github-profile-trophy-ochre.vercel.app/?username=atul-harsh33108&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
 </div>
+
+---
+
+## 🎬 Contribution Animations
 
 <div align="center">
 
@@ -335,19 +424,34 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 ### 🏔️ My contributions as a 3-D pixel landscape
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg" />
-  <img alt="3D contribution landscape" src="profile-3d-contrib/profile-green.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atul-harsh33108/atul-harsh33108/main/profile-3d-contrib/profile-night-view.svg" />
+  <img alt="3D contribution landscape" src="https://raw.githubusercontent.com/atul-harsh33108/atul-harsh33108/main/profile-3d-contrib/profile-green.svg" />
 </picture>
 
 ### 📈 Contribution activity
 
-<a href="https://github.com/atul-harsh33108"><img src="assets/contribution-activity.svg" alt="Daily GitHub contributions over the last 31 days" width="100%" /></a>
+<img src="https://github-readme-activity-graph-nine-theta.vercel.app/graph?username=atul-harsh33108&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=36BCF7&line=8B5CF6&point=36BCF7" alt="Contribution Graph" width="100%" />
 
 </div>
 
 ---
 
-## Dev journey
+## 🔥 Core Competencies
+
+```
+🤖  GenAI & LLM App Engineering      ████████████████████  95%
+🧠  ML Model Design & Training       ████████████████████  95%
+🗣️  Natural Language Processing      █████████████████████ 92%
+🧩  Data Structures & Algorithms     ██████████████████░░  90%
+🔍  RAG & Vector Databases           █████████████████░░░  88%
+👁️  Computer Vision                  ████████████████░░░░  82%
+🔄  CI/CD Pipeline Engineering       ████████████████░░░░  80%
+☁️  Cloud Computing (AWS)            ███████████████░░░░░  75%
+```
+
+---
+
+## 🧭 Dev Journey
 
 <details>
 <summary>📈 How I got here (click to expand)</summary>
@@ -364,7 +468,11 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 ---
 
-## Learning and fun facts
+## 💡 Currently Learning & Fun Facts
+
+<table>
+<tr>
+<td width="50%">
 
 ### 📚 Currently learning / exploring
 - 🤖 **Agentic AI** & tool-calling LLMs
@@ -373,6 +481,9 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 - 📦 **MLOps** end-to-end: model registry → drift → canary deploys
 - ⚡ CUDA kernels & GPU-accelerated inference
 
+</td>
+<td width="50%">
+
 ### 🎯 Fun facts
 - 🔬 Once clustered the **entire ArXiv** paper universe with Dask in one notebook
 - 🛒 Built a laptop recommender so good it knows what you want before you do
@@ -380,83 +491,13 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 - 📄 My offline RAG system became a **published IEEE paper** — research from a side project!
 - 🐳 Everything I ship goes through Docker — my `docker run` game is strong
 
----
-
-## More about me
-
-<details>
-<summary>⚡ Quick facts</summary>
-
-- 🔭 **Currently building:** [`rag-mlops-platform`](https://github.com/atul-harsh33108/rag-mlops-platform) — production-grade multi-tenant RAG SaaS · [`ChainChat`](https://github.com/atul-harsh33108/ChainChat)
-- 🏗️ I build the whole stack — model training → serving → Docker → K8s → Jenkins CI/CD
-- 🌱 **Learning:** Agentic AI · Multi-modal LLMs · Advanced RAG Architectures
-- 👯 **Open to collaborate on:** GenAI / RAG / MLOps / DevOps projects
-- 💬 **Ask me about:** RAG pipelines · LLM serving · Vector DBs · Kubernetes · CI/CD
-- 🎓 **Certificates:** all in [`My-Certificate`](https://github.com/atul-harsh33108/My-Certificate)
-- ⚡ **Fun fact:** every project I build ships with Docker + a CI/CD pipeline 🐳🔄
-
-</details>
-
-<details>
-<summary><b>Terminal and Python bio</b></summary>
-
-```text
-┌───( atul@gpu-rig )──────( ~/dev/atul-harsh33108 )──────────────┐
-│                                                                │
-│  $ whoami                                                      │
-│    → Atul Harsh · AI/ML & GenAI Engineer                       │
-│  $ cat focus.txt                                               │
-│    → GenAI · RAG Pipelines · LLM Apps · Agentic AI             │
-│  $ ls ./research                                               │
-│    → 2× IEEE conference papers 📄                              │
-│  $ systemctl status atul                                       │
-│    → 🤩 active · innovating · open to work                     │
-│                                                                │
-└────────────────────────────────────────────────────────────────┘
-```
-
-```python
-class AtulHarsh:
-    """AI/ML engineer turning research into production systems."""
-
-    def __init__(self):
-        self.name         = "Atul Harsh"
-        self.username     = "atul-harsh33108"
-        self.location     = "Gurugram, India 🇮🇳"
-        self.role         = "AI/ML Engineer · GenAI & RAG Specialist"
-        self.focus        = ["GenAI", "RAG Pipelines", "LLM Applications", "Agentic AI"]
-        self.devops       = "Docker · Kubernetes · Helm · Terraform · Jenkins · GitHub Actions"
-        self.research     = ["NLP", "Computer Vision", "Deep Learning"]
-        self.publications = 2  # IEEE ECAI 2026 · IEEE WcCST 2026
-        self.flagship     = "rag-mlops-platform → multi-tenant RAG SaaS: traced · costed · evaluated"
-        self.exploring    = "Agentic AI · Multi-modal LLMs · Advanced RAG Architectures"
-        self.open_to      = "collaborations · internships · research · open source"
-
-    def say_hi(self):
-        return "Bridging AI research and production — one commit at a time 🚀"
-```
-
-</details>
-
-<details>
-<summary><b>Self-assessed competencies</b></summary>
-
-```
-🤖  GenAI & LLM App Engineering      ████████████████████  95%
-🧠  ML Model Design & Training       ████████████████████  95%
-🗣️  Natural Language Processing      █████████████████████ 92%
-🧩  Data Structures & Algorithms     ██████████████████░░  90%
-🔍  RAG & Vector Databases           █████████████████░░░  88%
-👁️  Computer Vision                  ████████████████░░░░  82%
-🔄  CI/CD Pipeline Engineering       ████████████████░░░░  80%
-☁️  Cloud Computing (AWS)            ███████████████░░░░░  75%
-```
-
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
-## Let’s connect
+## 📫 Let's Connect
 
 <div align="center">
 
@@ -468,10 +509,14 @@ class AtulHarsh:
 
 </div>
 
+---
+
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:8B5CF6,100:36BCF7&height=150&section=footer&text=Let's+Build+Something+Amazing!&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=65" alt="footer banner" />
 
 **🤝 Open to collaborations · 💬 Always happy to connect · 🌟 Keep innovating**
 
-*“Turning data into insights and solutions — one commit at a time”* 🚀
+*"Turning data into insights and solutions — one commit at a time"* 🚀
 
 </div>
