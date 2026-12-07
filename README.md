@@ -2,7 +2,7 @@
 
 <img src="assets/profile-header.svg" width="100%" alt="Atul Harsh, AI and machine learning engineer" />
 
-[Featured projects](#featured-projects) · [IEEE research](#publications) · [Repository index](#repository-index) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
+[Featured projects](#featured-projects) · [Earlier projects](#earlier-projects) · [IEEE research](#publications) · [Repository index](#repository-index) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
 
 **GenAI · Multimodal RAG · LLM applications · MLOps · DevOps & AWS**
 
@@ -12,15 +12,15 @@ I build AI systems that run offline, ship on Kubernetes, and can be measured in 
 
 <div align="center">
 
-[![Explore the RAG platform](https://img.shields.io/badge/Explore%20the%20RAG%20platform-155E75?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108/rag-mlops-platform)
+[![Explore Commerce Intelligence](https://img.shields.io/badge/Explore%20Commerce%20Intelligence-155E75?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108/Commerce-Intelligence)
 [![Read the research](https://img.shields.io/badge/Read%20the%20research-4338CA?style=for-the-badge)](#publications)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atul-harsh-7-0000000ah/)
 
 </div>
 
-| [IEEE research](#publications) | [Offline multimodal RAG](#publications) | [Sentiment-aware RAG](https://github.com/atul-harsh33108/ecommerce-laptop-rag) |
+| [Commerce Intelligence](https://github.com/atul-harsh33108/Commerce-Intelligence) | [IEEE research](#publications) | [Offline multimodal RAG](#publications) |
 | :---: | :---: | :---: |
-| **2** conference papers | **0.86** Recall@5 in MORAG | **984** laptops indexed |
+| **9** Spring Boot services | **2** conference papers | **0.86** Recall@5 in MORAG |
 
 <div align="center">
 
@@ -44,6 +44,32 @@ I’m an AI/ML engineer based in Gurugram, India. I work across model training, 
 ---
 
 ## Featured projects
+
+### [Commerce Intelligence](https://github.com/atul-harsh33108/Commerce-Intelligence)
+
+An e-commerce storefront and analytics platform built around **nine Spring Boot services** and roughly **481,000 rows** from the public Olist dataset. Debezium and Kafka stream PostgreSQL changes into a MySQL warehouse, where a LangGraph agent generates and validates SQL for questions asked in plain English.
+
+`Java` `Spring Boot` `Kafka` `Debezium` `PostgreSQL` `MySQL` `LangGraph` `React`
+
+### [Packet Analyzer Agent](https://github.com/atul-harsh33108/Packet_analyzer_Agent)
+
+A Python packet-capture analysis tool that classifies application traffic and writes filtered captures and reports. Differential tests compare its behavior with the original C++ engine, and tests verify that single-process and parallel runs produce identical output for the same input and rules.
+
+`Python` `C++` `PCAP` `Multiprocessing` `Differential testing`
+
+### [MedBotAI HealthBot](https://github.com/atul-harsh33108/MedBotAI-HealthBot)
+
+A health-information assistant with a LangGraph workflow for retrieving evidence from selected medical sources, producing plain-language summaries, and reviewing citations. A FastAPI gateway streams the results to a React portal with voice input and printable summaries.
+
+`Python` `LangGraph` `FastAPI` `React` `RAG` `Server-Sent Events`
+
+### [ChainChat](https://github.com/atul-harsh33108/ChainChat)
+
+A team workspace for building, running, and sharing multi-step AI workflows. The visual editor connects prompt steps, the execution engine runs them in dependency order, and teams can inspect individual outputs or reuse workflows as templates.
+
+`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Redis`
+
+## Earlier projects
 
 ### 🏆 [rag-mlops-platform](https://github.com/atul-harsh33108/rag-mlops-platform)
 > **Flagship** — production-grade multi-tenant RAG SaaS
@@ -70,13 +96,6 @@ Multi-modal RAG running entirely on local models — private, air-gap-friendly r
 DistilBERT sentiment filtering + **Gemini 2.5 Flash** generation + ChromaDB, wrapped in a Streamlit UI with charts, comparison tool & chat history.
 
 `LangChain` `ChromaDB` `Gemini` `DistilBERT` `Streamlit`
-
-### 💬 [ChainChat](https://github.com/atul-harsh33108/ChainChat)
-> Real-time conversational chat application
-
-A modern, fast chat experience — one of my most actively developed projects right now.
-
-`JavaScript` `Real-time` `Chat`
 
 ### 🕸️ [RAG-Chatbot-on-web-scraped-data](https://github.com/atul-harsh33108/RAG-Chatbot-on-web-scraped-data)
 > Chatbot grounded in **live web-scraped data**
@@ -143,7 +162,8 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 | [RAG-Chatbot-on-web-scraped-data](https://github.com/atul-harsh33108/RAG-Chatbot-on-web-scraped-data) | RAG chatbot grounded on scraped web data | Python | ![](https://img.shields.io/github/stars/atul-harsh33108/RAG-Chatbot-on-web-scraped-data?style=social) |
 | [Offline-MultiModal-RAG](https://github.com/atul-harsh33108/Offline-MultiModal-RAG) | Fully offline multi-modal RAG pipeline (published as MORAG, IEEE ECAI 2026) | Python | ![](https://img.shields.io/github/stars/atul-harsh33108/Offline-MultiModal-RAG?style=social) |
 | [rag-mlops-platform](https://github.com/atul-harsh33108/rag-mlops-platform) | MLOps platform around RAG serving | Python | ![](https://img.shields.io/github/stars/atul-harsh33108/rag-mlops-platform?style=social) |
-| [ChainChat](https://github.com/atul-harsh33108/ChainChat) | LangChain-powered chat application | JavaScript | ![](https://img.shields.io/github/stars/atul-harsh33108/ChainChat?style=social) |
+| [ChainChat](https://github.com/atul-harsh33108/ChainChat) | Visual team workspace for reusable, multi-step AI workflows | Python / TypeScript | ![](https://img.shields.io/github/stars/atul-harsh33108/ChainChat?style=social) |
+| [MedBotAI-HealthBot](https://github.com/atul-harsh33108/MedBotAI-HealthBot) | LangGraph health-information assistant with evidence retrieval and a streaming React portal | Python / JavaScript | ![](https://img.shields.io/github/stars/atul-harsh33108/MedBotAI-HealthBot?style=social) |
 | [langchain_mind](https://github.com/atul-harsh33108/langchain_mind) | LangChain revision notes & playground | HTML | ![](https://img.shields.io/github/stars/atul-harsh33108/langchain_mind?style=social) |
 
 </details>
@@ -171,6 +191,8 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 | [Introduction-to-Test-and-Behavior-Driven-Development-IBM](https://github.com/atul-harsh33108/Introduction-to-Test-and-Behavior-Driven-Development-IBM) | IBM TDD/BDD intro course project | Python | ![](https://img.shields.io/github/stars/atul-harsh33108/Introduction-to-Test-and-Behavior-Driven-Development-IBM?style=social) |
 | [deploy-react-app-on-ec2](https://github.com/atul-harsh33108/deploy-react-app-on-ec2) | Deploy a React app on AWS EC2 | CSS | ![](https://img.shields.io/github/stars/atul-harsh33108/deploy-react-app-on-ec2?style=social) |
 | [Full-Commit](https://github.com/atul-harsh33108/Full-Commit) | Git workflow practice repo | — | ![](https://img.shields.io/github/stars/atul-harsh33108/Full-Commit?style=social) |
+| [Commerce-Intelligence](https://github.com/atul-harsh33108/Commerce-Intelligence) | Spring Boot storefront with change data capture and a natural-language analytics service | Java / Python | ![](https://img.shields.io/github/stars/atul-harsh33108/Commerce-Intelligence?style=social) |
+| [Packet_analyzer_Agent](https://github.com/atul-harsh33108/Packet_analyzer_Agent) | Packet-capture classifier, filter, and reporting tool with differential tests | Python / C++ | ![](https://img.shields.io/github/stars/atul-harsh33108/Packet_analyzer_Agent?style=social) |
 
 </details>
 
@@ -404,7 +426,7 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 <details>
 <summary>⚡ Quick facts</summary>
 
-- 🔭 **Currently building:** [`rag-mlops-platform`](https://github.com/atul-harsh33108/rag-mlops-platform) — production-grade multi-tenant RAG SaaS · [`ChainChat`](https://github.com/atul-harsh33108/ChainChat)
+- 🔭 **Recent public work** includes [Commerce Intelligence](https://github.com/atul-harsh33108/Commerce-Intelligence), [Packet Analyzer Agent](https://github.com/atul-harsh33108/Packet_analyzer_Agent), [MedBotAI HealthBot](https://github.com/atul-harsh33108/MedBotAI-HealthBot), and [ChainChat](https://github.com/atul-harsh33108/ChainChat).
 - 🏗️ I build the whole stack — model training → serving → Docker → K8s → Jenkins CI/CD
 - 🌱 **Learning:** Agentic AI · Multi-modal LLMs · Advanced RAG Architectures
 - 👯 **Open to collaborate on:** GenAI / RAG / MLOps / DevOps projects
