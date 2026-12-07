@@ -1,49 +1,27 @@
 <div align="center">
 
-<img src="assets/profile-header.svg" width="100%" alt="Atul Harsh, AI and machine learning engineer" />
+<img src="assets/profile-header.svg" width="100%" alt="Atul Harsh. AI and data systems, from model to deployment." />
 
 [Featured projects](#featured-projects) · [Earlier projects](#earlier-projects) · [IEEE research](#publications) · [Repository index](#repository-index) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
 
-**GenAI · Multimodal RAG · LLM applications · MLOps · DevOps & AWS**
-
-I build AI systems that run offline, ship on Kubernetes, and can be measured in production.
-
 </div>
-
-<div align="center">
-
-[![Explore Commerce Intelligence](https://img.shields.io/badge/Explore%20Commerce%20Intelligence-155E75?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108/Commerce-Intelligence)
-[![Read the research](https://img.shields.io/badge/Read%20the%20research-4338CA?style=for-the-badge)](#publications)
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atul-harsh-7-0000000ah/)
-
-</div>
-
-| [Commerce Intelligence](https://github.com/atul-harsh33108/Commerce-Intelligence) | [IEEE research](#publications) | [Offline multimodal RAG](#publications) |
-| :---: | :---: | :---: |
-| **9** Spring Boot services | **2** conference papers | **0.86** Recall@5 in MORAG |
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108)
-[![Followers](https://img.shields.io/github/followers/atul-harsh33108?style=for-the-badge&color=8B5CF6&label=Followers&logo=github)](https://github.com/atul-harsh33108)
-[![Public Repos](https://badges.pufler.dev/repos/atul-harsh33108?style=for-the-badge&color=36BCF7&label=Public%20Repos&logo=github)](https://github.com/atul-harsh33108?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=atul-harsh33108&style=for-the-badge&color=blueviolet&label=Profile+Views)](https://github.com/atul-harsh33108)
-[![Location](https://img.shields.io/badge/Location-Gurugram,%20India-36BCF7?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/atul-harsh33108)
-[![Status](https://img.shields.io/badge/Status-Innovating-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/atul-harsh33108)
-
-</div>
-
----
-
-## About me
-
-I’m an AI/ML engineer based in Gurugram, India. I work across model training, serving, containerized deployment, and CI/CD. My research covers NLP, computer vision, and deep learning. I’m open to internships, research, open-source work, and collaborations in GenAI, RAG, MLOps, and DevOps.
-
-> **In the works** · I’m privately developing the next iteration of my offline multimodal RAG work.
 
 ---
 
 ## Featured projects
+
+<p align="center">
+  <a href="https://github.com/atul-harsh33108/Commerce-Intelligence"><img src="assets/commerce-intelligence.svg" width="49%" alt="Commerce Intelligence. Storefront events feed a sales chart for plain-English analytics." /></a>
+  <a href="https://github.com/atul-harsh33108/Packet_analyzer_Agent"><img src="assets/packet-analyzer.svg" width="49%" alt="Packet Analyzer Agent. A packet trace branches into application traffic reports." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/atul-harsh33108/MedBotAI-HealthBot"><img src="assets/medbot.svg" width="49%" alt="MedBotAI HealthBot. Source documents feed a cited health-information summary." /></a>
+  <a href="https://github.com/atul-harsh33108/ChainChat"><img src="assets/chainchat.svg" width="49%" alt="ChainChat. Connected prompt steps produce inspectable outputs." /></a>
+</p>
+
+<details>
+<summary><strong>Project descriptions and tech stacks</strong></summary>
 
 ### [Commerce Intelligence](https://github.com/atul-harsh33108/Commerce-Intelligence)
 
@@ -68,6 +46,48 @@ A health-information assistant with a LangGraph workflow for retrieving evidence
 A team workspace for building, running, and sharing multi-step AI workflows. The visual editor connects prompt steps, the execution engine runs them in dependency order, and teams can inspect individual outputs or reuse workflows as templates.
 
 `Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Redis`
+
+</details>
+
+---
+
+## Publications
+
+Two peer-reviewed IEEE conference papers on offline multimodal retrieval, question answering, and document retrieval.
+
+### 📑 [MORAG: A Multimodal Offline RAG System Using LLMs](https://ieeexplore.ieee.org/document/11613599)
+
+**2026 18th International Conference on Electronics, Computers and Artificial Intelligence (ECAI)** · IEEE
+📍 Bucharest, Romania · July 2026
+
+A fully **offline multimodal RAG** system — text, image & audio — with zero cloud APIs:
+
+- 🔌 **Local-first architecture:** encoding → retrieval → generation entirely on local hardware, for privacy-sensitive & resource-constrained environments
+- 🧩 **Multimodal pipeline:** MiniLM (text) · Whisper (audio) · CLIP + Tesseract OCR (images), unified indexing in a local ChromaDB vector store with hybrid retrieval
+- ⚡ **Efficient local inference:** Phi-3 Mini (3.8B) with 4-bit GGUF quantization + hybrid CPU-GPU offloading via Ollama
+- 📊 **Results:** **0.86 Recall@5** overall (0.91 text · 0.82 audio · 0.76 image) · **42.1 tokens/s** · **120 ms time-to-first-token** on RTX 3050 4GB, peak VRAM 3.8 GB
+- 🌍 **Impact:** privacy-preserving, explainable, low-latency multimodal assistants for offline / disconnected / low-bandwidth environments
+
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FECAI69016.2026.11613599-36BCF7?style=flat-square)](https://doi.org/10.1109/ECAI69016.2026.11613599)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square)](https://ieeexplore.ieee.org/document/11613599)
+
+### 📑 [Fine-Tuning T5 and BERT for QA & Document Retrieval](https://ieeexplore.ieee.org/document/11495641)
+
+**2026 World Conference on Computational Science and Technology (WcCST)** · IEEE
+📍 Gharuan, India · March 2026
+
+A transfer-learning study for **Question Answering & Document Retrieval**:
+
+- 🔄 **Transfer learning:** fine-tuning pre-trained language models for downstream NLP tasks
+- 🤖 **Models studied:** T5 (Text-To-Text Transfer Transformer) & BERT (Bidirectional Encoder Representations from Transformers)
+- 🎯 **Focus:** capturing semantics, extracting relevant information & answering questions with high precision
+- 📈 **Evaluation:** architectures, training methodologies & performance across various datasets
+- 🛠️ **Practical relevance:** challenges & insights for reliable, efficient, high-quality NLP systems in the real world
+
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FWcCST67302.2026.11495641-8B5CF6?style=flat-square)](https://doi.org/10.1109/WcCST67302.2026.11495641)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square)](https://ieeexplore.ieee.org/document/11495641)
+
+---
 
 ## Earlier projects
 
@@ -113,41 +133,15 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 ---
 
-## Publications
+## About me
 
-Two peer-reviewed IEEE conference papers on offline multimodal retrieval, question answering, and document retrieval.
+**GenAI · Multimodal RAG · LLM applications · MLOps · DevOps & AWS**
 
-### 📑 [MORAG: A Multimodal Offline RAG System Using LLMs](https://ieeexplore.ieee.org/document/11613599)
+I build AI systems that run offline, ship on Kubernetes, and can be measured in production.
 
-**2026 18th International Conference on Electronics, Computers and Artificial Intelligence (ECAI)** · IEEE
-📍 Bucharest, Romania · July 2026
+I’m an AI/ML engineer based in Gurugram, India. I work across model training, serving, containerized deployment, and CI/CD. My research covers NLP, computer vision, and deep learning. I’m open to internships, research, open-source work, and collaborations in GenAI, RAG, MLOps, and DevOps.
 
-A fully **offline multimodal RAG** system — text, image & audio — with zero cloud APIs:
-
-- 🔌 **Local-first architecture:** encoding → retrieval → generation entirely on local hardware, for privacy-sensitive & resource-constrained environments
-- 🧩 **Multimodal pipeline:** MiniLM (text) · Whisper (audio) · CLIP + Tesseract OCR (images), unified indexing in a local ChromaDB vector store with hybrid retrieval
-- ⚡ **Efficient local inference:** Phi-3 Mini (3.8B) with 4-bit GGUF quantization + hybrid CPU-GPU offloading via Ollama
-- 📊 **Results:** **0.86 Recall@5** overall (0.91 text · 0.82 audio · 0.76 image) · **42.1 tokens/s** · **120 ms time-to-first-token** on RTX 3050 4GB, peak VRAM 3.8 GB
-- 🌍 **Impact:** privacy-preserving, explainable, low-latency multimodal assistants for offline / disconnected / low-bandwidth environments
-
-[![DOI](https://img.shields.io/badge/DOI-10.1109%2FECAI69016.2026.11613599-36BCF7?style=flat-square)](https://doi.org/10.1109/ECAI69016.2026.11613599)
-[![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square)](https://ieeexplore.ieee.org/document/11613599)
-
-### 📑 [Fine-Tuning T5 and BERT for QA & Document Retrieval](https://ieeexplore.ieee.org/document/11495641)
-
-**2026 World Conference on Computational Science and Technology (WcCST)** · IEEE
-📍 Gharuan, India · March 2026
-
-A transfer-learning study for **Question Answering & Document Retrieval**:
-
-- 🔄 **Transfer learning:** fine-tuning pre-trained language models for downstream NLP tasks
-- 🤖 **Models studied:** T5 (Text-To-Text Transfer Transformer) & BERT (Bidirectional Encoder Representations from Transformers)
-- 🎯 **Focus:** capturing semantics, extracting relevant information & answering questions with high precision
-- 📈 **Evaluation:** architectures, training methodologies & performance across various datasets
-- 🛠️ **Practical relevance:** challenges & insights for reliable, efficient, high-quality NLP systems in the real world
-
-[![DOI](https://img.shields.io/badge/DOI-10.1109%2FWcCST67302.2026.11495641-8B5CF6?style=flat-square)](https://doi.org/10.1109/WcCST67302.2026.11495641)
-[![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square)](https://ieeexplore.ieee.org/document/11495641)
+> **In the works** · I’m privately developing the next iteration of my offline multimodal RAG work.
 
 ---
 
@@ -341,6 +335,14 @@ A transfer-learning study for **Question Answering & Document Retrieval**:
 
 ## GitHub activity
 
+<div align="center">
+
+[![Followers](https://img.shields.io/github/followers/atul-harsh33108?style=for-the-badge&color=8B5CF6&label=Followers&logo=github)](https://github.com/atul-harsh33108)
+[![Public Repos](https://badges.pufler.dev/repos/atul-harsh33108?style=for-the-badge&color=36BCF7&label=Public%20Repos&logo=github)](https://github.com/atul-harsh33108?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=atul-harsh33108&style=for-the-badge&color=blueviolet&label=Profile+Views)](https://github.com/atul-harsh33108)
+
+</div>
+
 ### GitHub stats
 
 <div align="center">
@@ -500,10 +502,9 @@ class AtulHarsh:
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atul-harsh-7-0000000ah/)
+[![Location](https://img.shields.io/badge/Location-Gurugram,%20India-36BCF7?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/atul-harsh33108)
+[![Status](https://img.shields.io/badge/Status-Innovating-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/atul-harsh33108)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atul-harsh33108)
-[![Public Repos](https://badges.pufler.dev/repos/atul-harsh33108?style=for-the-badge&color=36BCF7&label=Public%20Repos&logo=github)](https://github.com/atul-harsh33108?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/atul-harsh33108?style=for-the-badge&color=8B5CF6&label=Followers&logo=github)](https://github.com/atul-harsh33108)
-[![Profile Views](https://komarev.com/ghpvc/?username=atul-harsh33108&style=for-the-badge&color=blueviolet&label=Profile+Views)](https://github.com/atul-harsh33108)
 
 </div>
 

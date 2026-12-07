@@ -1,38 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title description">
   <title id="title">Atul Harsh</title>
-  <desc id="description">AI and machine learning engineer</desc>
+  <desc id="description">AI and data systems, from model to deployment. An illustration shows storefront events flowing into an analytics warehouse.</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1">
-      <stop stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#142438"/>
+    <linearGradient id="sky" x2="100%" y2="100%">
+      <stop stop-color="#101832"/>
+      <stop offset="1" stop-color="#1b2547"/>
     </linearGradient>
-    <linearGradient id="signal" x2="1" y2="1">
-      <stop stop-color="#62d9e7"/>
-      <stop offset="1" stop-color="#a298ff"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#a8c0e0" opacity=".23"/>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M0 25V0h25" fill="none" stroke="#a5b6ee" stroke-opacity=".18"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="998" height="238" rx="20" fill="url(#background)" stroke="#2d4058" stroke-width="2"/>
-  <path d="M555 2h423a20 20 0 0 1 20 20v196a20 20 0 0 1-20 20H555z" fill="url(#dots)"/>
-  <path d="M56 55h43" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
-  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-    <text x="56" y="92" fill="#a6eef3" font-size="18" font-weight="650" letter-spacing="4">AI / ML ENGINEER</text>
-    <text x="52" y="182" fill="#f1f6ff" font-size="89" font-weight="720" letter-spacing="-4">Atul Harsh</text>
+  <rect width="960" height="340" rx="25" fill="url(#sky)"/>
+  <path d="M485 1h450a24 24 0 0 1 24 24v290a24 24 0 0 1-24 24H485z" fill="url(#grid)"/>
+  <path d="M48 66h66" stroke="#ff9a87" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="46" y="120" fill="#64e1ec" font-size="23" font-weight="700" letter-spacing="4">AI &amp; DATA SYSTEMS</text>
+    <text x="42" y="211" fill="#fff5e5" font-size="96" font-weight="750" letter-spacing="-5">Atul Harsh</text>
+    <text x="48" y="260" fill="#d9ddf1" font-size="26">From model to deployment</text>
   </g>
-  <g fill="none" stroke="url(#signal)" stroke-linejoin="round">
-    <path d="m800 48 126 75-126 71-126-71z" opacity=".74"/>
-    <path d="m800 79 80 46-80 45-80-45z" opacity=".52"/>
-    <path d="M800 48v146m-126-71h252" opacity=".37"/>
-    <path d="m674 123 46 2 80-46 80 46 46-2" stroke-width="2.5"/>
+  <g fill="none" stroke-width="3">
+    <path d="M637 142h53q18 0 18 18v18q0 18 18 18h65" stroke="#64e1ec"/>
+    <path d="M637 169h36q15 0 15 15v49q0 15 15 15h75" stroke="#c0a4ff" stroke-dasharray="3 9" stroke-linecap="round"/>
+    <path d="M662 142h20m69 54h15" stroke="#fff5e5" stroke-linecap="round"/>
+    <rect x="543" y="93" width="94" height="103" rx="16" fill="#17213b" stroke="#ff9a87"/>
+    <path d="M554 126l10-20h52l10 20zm5 0v60h62v-60m-43 60v-33h24v33" stroke="#ff9a87" stroke-linejoin="round"/>
+    <circle cx="708" cy="175" r="7" fill="#64e1ec" stroke="#101832"/>
+    <path d="M792 170v68c0 13 22 23 50 23s50-10 50-23v-68" fill="#222b4e" stroke="#c0a4ff"/>
+    <ellipse cx="842" cy="170" rx="50" ry="22" fill="#30355c" stroke="#c0a4ff"/>
+    <path d="M792 204c0 13 22 23 50 23s50-10 50-23" stroke="#c0a4ff"/>
+    <path d="M822 167v-12m20 14v-21m20 18v-30" stroke="#ffcf75" stroke-width="7" stroke-linecap="round"/>
   </g>
-  <g fill="#101c2c" stroke="#69dce8" stroke-width="2">
-    <circle cx="674" cy="123" r="5"/>
-    <circle cx="720" cy="125" r="5"/>
-    <circle cx="800" cy="79" r="5"/>
-    <circle cx="880" cy="125" r="5"/>
-    <circle cx="926" cy="123" r="5"/>
-  </g>
-  <circle cx="800" cy="123" r="9" fill="#a298ff"/>
 </svg>

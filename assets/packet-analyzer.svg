@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="223" viewBox="0 0 400 223" role="img" aria-labelledby="title desc">
+  <title id="title">Packet Analyzer Agent</title>
+  <desc id="desc">Turn captures into traffic reports.</desc>
+  <rect x="1" y="1" width="398" height="221" rx="19" fill="#101a30" stroke="#64e1ec" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M22 43h356m-356 28h356m-356 28h356" stroke="#64e1ec" opacity=".13"/>
+  <g transform="translate(0 9)" stroke="#64e1ec" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 55h100c31 0 41-34 71-34h52M175 55h123m-123 0c31 0 41 35 71 35h52"/><rect x="100" y="47" width="20" height="16" rx="4" fill="#64e1ec"/><rect x="297" y="13" width="30" height="16" rx="4"/><rect x="297" y="47" width="30" height="16" rx="4"/><rect x="297" y="82" width="30" height="16" rx="4"/>
+  </g>
+  <path d="M20 117h360" stroke="#64e1ec" opacity=".35"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="21" y="151" fill="#fff5e5" font-size="31" font-weight="720">Packet Analyzer</text>
+    <text x="21" y="183" fill="#fff5e5" font-size="31" font-weight="720">Agent</text>
+    <text x="21" y="207" fill="#64e1ec" font-size="18">Turn captures into traffic reports.</text>
+    <text x="353" y="154" fill="#64e1ec" font-size="26">↗</text>
+  </g>
+</svg>
