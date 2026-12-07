@@ -27,54 +27,9 @@
 
 ## 🧠 About Me
 
-```text
-┌───( atul@gpu-rig )──────( ~/dev/atul-harsh33108 )──────────────┐
-│                                                                │
-│  $ whoami                                                      │
-│    → Atul Harsh · AI/ML & GenAI Engineer                       │
-│  $ cat focus.txt                                               │
-│    → GenAI · RAG Pipelines · LLM Apps · Agentic AI             │
-│  $ ls ./research                                               │
-│    → 2× IEEE conference papers 📄                              │
-│  $ systemctl status atul                                       │
-│    → 🤩 active · innovating · open to work                     │
-│                                                                │
-└────────────────────────────────────────────────────────────────┘
-```
+I’m an AI/ML engineer based in Gurugram, India. I build and deploy RAG pipelines and LLM applications, from model training and serving to containerized deployment and CI/CD. My research covers NLP, computer vision, and deep learning.
 
-```python
-class AtulHarsh:
-    """AI/ML engineer turning research into production systems."""
-
-    def __init__(self):
-        self.name         = "Atul Harsh"
-        self.username     = "atul-harsh33108"
-        self.location     = "Gurugram, India 🇮🇳"
-        self.role         = "AI/ML Engineer · GenAI & RAG Specialist"
-        self.focus        = ["GenAI", "RAG Pipelines", "LLM Applications", "Agentic AI"]
-        self.devops       = "Docker · Kubernetes · Helm · Terraform · Jenkins · GitHub Actions"
-        self.research     = ["NLP", "Computer Vision", "Deep Learning"]
-        self.publications = 2  # IEEE ECAI 2026 · IEEE WcCST 2026
-        self.flagship     = "rag-mlops-platform → multi-tenant RAG SaaS: traced · costed · evaluated"
-        self.exploring    = "Agentic AI · Multi-modal LLMs · Advanced RAG Architectures"
-        self.open_to      = "collaborations · internships · research · open source"
-
-    def say_hi(self):
-        return "Bridging AI research and production — one commit at a time 🚀"
-```
-
-<details>
-<summary>⚡ Quick facts</summary>
-
-- 🔭 **Currently building:** [`rag-mlops-platform`](https://github.com/atul-harsh33108/rag-mlops-platform) — production-grade multi-tenant RAG SaaS · [`ChainChat`](https://github.com/atul-harsh33108/ChainChat)
-- 🏗️ I build the whole stack — model training → serving → Docker → K8s → Jenkins CI/CD
-- 🌱 **Learning:** Agentic AI · Multi-modal LLMs · Advanced RAG Architectures
-- 👯 **Open to collaborate on:** GenAI / RAG / MLOps / DevOps projects
-- 💬 **Ask me about:** RAG pipelines · LLM serving · Vector DBs · Kubernetes · CI/CD
-- 🎓 **Certificates:** all in [`My-Certificate`](https://github.com/atul-harsh33108/My-Certificate)
-- ⚡ **Fun fact:** every project I build ships with Docker + a CI/CD pipeline 🐳🔄
-
-</details>
+I’m open to internships, research collaborations, and open-source projects in GenAI, RAG, and MLOps.
 
 ---
 
@@ -282,17 +237,7 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 ## 🛠️ Tech Arsenal
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,bash&theme=dark" alt="Core Languages" />
-<br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,pandas&theme=dark" alt="ML Stack" />
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,git,aws&theme=dark" alt="DevOps Stack" />
-
-</div>
-
-<details open>
+<details>
 <summary><b>💻 Languages</b></summary>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -307,7 +252,7 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 </details>
 
-<details open>
+<details>
 <summary><b>🤖 AI / ML / GenAI</b></summary>
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -324,7 +269,7 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 </details>
 
-<details open>
+<details>
 <summary><b>☁️ DevOps & Cloud</b></summary>
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
@@ -341,7 +286,7 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 </details>
 
-<details open>
+<details>
 <summary><b>🗄️ Data & AI Infrastructure</b></summary>
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -361,7 +306,7 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 </details>
 
-<details open>
+<details>
 <summary><b>🌐 Web & Apps</b></summary>
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -373,13 +318,12 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 </details>
 
 <details>
-<summary><b>📦 Recently used & exploring</b></summary>
+<summary><b>📦 Additional tools & methods</b></summary>
 
 - **LLM stack:** Gemini 2.5 Flash · LangChain · HuggingFace · DistilBERT · Phi-3 Mini · Whisper · CLIP · Watsonx
-- **Data:** Pandas · Dask · PySpark · Plotly · UMAP · t-SNE
+- **Data:** Plotly · UMAP · t-SNE
 - **NLP:** SciSpacy · TF-IDF · GloVe · K-Means · PCA
 - **Cloud:** AWS EC2 · S3 · EKS · IBM Cloud
-- **Exploring:** Agentic AI · Multi-modal LLMs · Advanced RAG (hybrid search, re-ranking, graph-RAG) · MLOps
 
 </details>
 
@@ -430,24 +374,9 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 ### 📈 Contribution activity
 
-<img src="https://github-readme-activity-graph-nine-theta.vercel.app/graph?username=atul-harsh33108&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=36BCF7&line=8B5CF6&point=36BCF7" alt="Contribution Graph" width="100%" />
+<a href="https://github.com/atul-harsh33108"><img src="assets/contribution-activity.svg" alt="Daily GitHub contributions over the last 31 days" width="100%" /></a>
 
 </div>
-
----
-
-## 🔥 Core Competencies
-
-```
-🤖  GenAI & LLM App Engineering      ████████████████████  95%
-🧠  ML Model Design & Training       ████████████████████  95%
-🗣️  Natural Language Processing      █████████████████████ 92%
-🧩  Data Structures & Algorithms     ██████████████████░░  90%
-🔍  RAG & Vector Databases           █████████████████░░░  88%
-👁️  Computer Vision                  ████████████████░░░░  82%
-🔄  CI/CD Pipeline Engineering       ████████████████░░░░  80%
-☁️  Cloud Computing (AWS)            ███████████████░░░░░  75%
-```
 
 ---
 
@@ -468,32 +397,13 @@ LSTM + Logistic Regression + Naive Bayes, containerized with **Docker** and auto
 
 ---
 
-## 💡 Currently Learning & Fun Facts
+## 💡 Currently Learning
 
-<table>
-<tr>
-<td width="50%">
-
-### 📚 Currently learning / exploring
 - 🤖 **Agentic AI** & tool-calling LLMs
 - 🧠 Multi-modal LLMs (vision + text + audio)
 - 🏗️ Advanced **RAG** architectures (hybrid search, re-ranking, graph-RAG)
 - 📦 **MLOps** end-to-end: model registry → drift → canary deploys
 - ⚡ CUDA kernels & GPU-accelerated inference
-
-</td>
-<td width="50%">
-
-### 🎯 Fun facts
-- 🔬 Once clustered the **entire ArXiv** paper universe with Dask in one notebook
-- 🛒 Built a laptop recommender so good it knows what you want before you do
-- 🐍 My contribution graph literally plays Snake (scroll up ↑)
-- 📄 My offline RAG system became a **published IEEE paper** — research from a side project!
-- 🐳 Everything I ship goes through Docker — my `docker run` game is strong
-
-</td>
-</tr>
-</table>
 
 ---
 
